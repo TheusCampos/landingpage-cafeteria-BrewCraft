@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrewCraft | Bons Cafés, Dias Melhores</title>
+    <meta name="description" content="Cafeteria BrewCraft: Feito com paixão, preparado para você. Comece seu dia da maneira certa com nossos cafés premium.">
+    
+    <!-- SEO & Open Graph -->
+    <meta property="og:title" content="BrewCraft | Bons Cafés, Dias Melhores">
+    <meta property="og:description" content="Cafeteria BrewCraft: Feito com paixão, preparado para você.">
+    <meta property="og:type" content="website">
+    
+    <!-- Preload Critical Assets -->
+    <link rel="preload" as="image" href="./assets/img/Fundo-hero.jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/index.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container header__container d-flex justify-between align-center">
+            <a href="#" class="header__logo">BrewCraft</a>
+            <nav class="header__nav">
+                <ul class="d-flex align-center gap-md">
+                    <li><a href="#home" class="header__link">Início</a></li>
+                    <li><a href="#story" class="header__link">Nossa História</a></li>
+                    <li><a href="#specials" class="header__link">Cardápio</a></li>
+                    <li><a href="#contact" class="header__link">Contato</a></li>
+                </ul>
+            </nav>
+            <button class="btn btn--outline header__btn">Pedir Agora <i data-lucide="arrow-right"></i></button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero d-flex align-center" id="home">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">Bons Cafés<br><span>Dias Melhores</span></h1>
+                    <p class="hero__text">Feito com paixão, preparado para você.<br>Comece seu dia da maneira certa.</p>
+                    <a href="#specials" class="btn btn--primary">Explorar Cardápio <i data-lucide="arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Story Section -->
+        <section class="story section" id="story">
+            <div class="container story__container d-flex align-center justify-between gap-lg">
+                <div class="story__content">
+                    <span class="section-tag">Nossa História</span>
+                    <h2 class="story__title">Feito com Coração,<br>Servido com Amor</h2>
+                    <p class="story__text">Na BrewCraft, acreditamos que um ótimo café aproxima as pessoas. Selecionamos os melhores grãos e preparamos cada xícara com cuidado.</p>
+                    <a href="#" class="btn btn--primary">Descubra Mais <i data-lucide="arrow-right"></i></a>
+                </div>
+                <div class="story__image-wrapper">
+                    <img src="./assets/img/fundo-xicara.png" alt="Ramo de café desenhado" class="story__bg-image" loading="lazy" width="750" height="750">
+                    <img src="./assets/img/xicara-sobre.png" alt="Despejando leite no café" class="story__image" loading="lazy" width="600" height="600">
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Specials Section -->
+        <section class="specials section" id="specials">
+            <div class="container">
+                <div class="specials__header d-flex justify-between align-center">
+                    <div class="specials__title-wrapper">
+                        <span class="section-tag">Nossas Especialidades</span>
+                        <h2 class="specials__title">Goles que Valem a Pena Saborear</h2>
+                        <div class="specials__divider"></div>
+                    </div>
+                    <a href="#" class="btn btn--primary">Ver Cardápio Completo <i data-lucide="arrow-right"></i></a>
+                </div>
+
+                <div class="specials__grid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-card__image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1534687941688-651ccaafbff8?auto=format&fit=crop&q=80&w=400" alt="Cappuccino Cremoso" class="product-card__image" loading="lazy" width="400" height="250">
+                        </div>
+                        <div class="product-card__content">
+                            <h3 class="product-card__title">Cappuccino</h3>
+                            <p class="product-card__desc">Suave, rico e perfeitamente equilibrado</p>
+                            <span class="product-card__price">R$ 14,50</span>
+                        </div>
+                    </div>
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-card__image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&q=80&w=400" alt="Caramel Latte Doce" class="product-card__image" loading="lazy" width="400" height="250">
+                        </div>
+                        <div class="product-card__content">
+                            <h3 class="product-card__title">Caramel Latte</h3>
+                            <p class="product-card__desc">Doce, cremoso e irresistível</p>
+                            <span class="product-card__price">R$ 18,20</span>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-card__image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&q=80&w=400" alt="Iced Americano Gelado" class="product-card__image" loading="lazy" width="400" height="250">
+                        </div>
+                        <div class="product-card__content">
+                            <h3 class="product-card__title">Iced Americano</h3>
+                            <p class="product-card__desc">Intenso, refrescante e sempre um clássico</p>
+                            <span class="product-card__price">R$ 12,00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Special Offer Section -->
+        <section class="promo section">
+            <div class="container promo__container d-flex align-center justify-between">
+                <div class="promo__content">
+                    <span class="section-tag">Oferta Especial</span>
+                    <h2 class="promo__title">20% de Desconto no seu Primeiro Pedido</h2>
+                    <p class="promo__text">Porque grandes dias começam com um ótimo café.</p>
+                    <a href="#" class="btn btn--primary">Comprar Agora <i data-lucide="arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features section">
+            <div class="container">
+                <div class="features__grid">
+                    <div class="feature-item text-center">
+                        <i data-lucide="coffee" class="feature-item__icon"></i>
+                        <h3 class="feature-item__title">Grãos Premium</h3>
+                        <p class="feature-item__desc">Originários das melhores fazendas de café</p>
+                    </div>
+                    <div class="feature-item text-center">
+                        <i data-lucide="award" class="feature-item__icon"></i>
+                        <h3 class="feature-item__title">Preparo Especialista</h3>
+                        <p class="feature-item__desc">Feito com perfeição para todos os gostos</p>
+                    </div>
+                    <div class="feature-item text-center">
+                        <i data-lucide="leaf" class="feature-item__icon"></i>
+                        <h3 class="feature-item__title">Sustentável</h3>
+                        <p class="feature-item__desc">Escolhas ecológicas para um futuro melhor</p>
+                    </div>
+                    <div class="feature-item text-center">
+                        <i data-lucide="heart" class="feature-item__icon"></i>
+                        <h3 class="feature-item__title">Feito com Amor</h3>
+                        <p class="feature-item__desc">Cada xícara é preparada com paixão</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer section" id="contact">
+        <div class="container text-center">
+            <h2 class="footer__logo">BrewCraft</h2>
+            <p class="footer__text">Feito com paixão, preparado para você.</p>
+            <div class="footer__social d-flex justify-center gap-sm">
+                <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+            </div>
+            <p class="footer__copyright">&copy; 2026 BrewCraft. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Smooth Scroll (Lenis) & GSAP -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script type="module" src="assets/js/index.js"></script>
+    <script>
+      // Initialize Lucide Icons
+      lucide.createIcons();
+    </script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+/* assets/css/pages/index/promo.css */
+.promo {
+  position: relative;
+  background-image: url('../../../img/Oferta-especial.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.promo__content {
+  flex: 1;
+  max-width: 500px;
+  position: relative;
+  z-index: 2;
+}
+
+.promo__title {
+  margin-bottom: var(--spacing-md);
+}
+
+.promo__text {
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: var(--spacing-lg);
+}
+
+.promo__image-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  position: relative;
+  z-index: 1;
+}
+
+.promo__image {
+  max-width: 400px;
+  transform: rotate(5deg);
+  filter: drop-shadow(0 20px 30px rgba(0,0,0,0.5));
+}
+
+@media (max-width: 992px) {
+  .promo__container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .promo__content {
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .promo__image-wrapper {
+    margin-top: var(--spacing-lg);
+    justify-content: center;
+  }
+  .promo__image {
+    max-width: 300px;
+    transform: none;
+  }
+}

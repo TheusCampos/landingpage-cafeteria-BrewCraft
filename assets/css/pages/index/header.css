@@ -1,0 +1,35 @@
+/* assets/css/pages/index/header.css */
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: var(--spacing-md) 0;
+  z-index: 100;
+}
+
+.header__logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-text);
+  letter-spacing: 1px;
+}
+
+.header__link {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text);
+  transition: var(--transition-fast);
+}
+
+.header__link:hover {
+  color: var(--color-primary);
+}
+
+@media (max-width: 768px) {
+  .header__nav {
+    display: none;
+  }
+}
