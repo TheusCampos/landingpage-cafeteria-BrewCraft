@@ -27,6 +27,8 @@
   align-items: center;
   justify-content: center;
   padding: 0.85rem 2.25rem;
+  min-height: 48px;
+  min-width: 48px;
   font-size: 0.8125rem;
   font-weight: 600;
   border-radius: 50px; /* Minimalist pill shape */
@@ -91,10 +93,20 @@
 }
 
 .section-tag {
-  font-size: 0.875rem;
+  font-size: 0.8125rem;
   text-transform: uppercase;
-  letter-spacing: 0.15em;
+  letter-spacing: 0.2em;
   color: var(--color-text-muted);
-  display: block;
+  display: inline-flex;
+  align-items: center;
   margin-bottom: var(--spacing-sm);
+}
+
+.section-tag::before {
+  content: '';
+  display: block;
+  width: 30px;
+  height: 1px;
+  background-color: var(--color-primary);
+  margin-right: 12px;
 }

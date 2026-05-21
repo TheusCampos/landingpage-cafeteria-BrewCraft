@@ -26,14 +26,22 @@
 <body>
     <header class="header" id="header">
         <div class="container header__container d-flex justify-between align-center">
-            <a href="#" class="header__logo">BrewCraft</a>
-            <nav class="header__nav">
+            <a href="#" class="header__logo">
+                <img src="./assets/img/Logo-brewCraft.png" alt="BrewCraft Logo" class="header__logo-img" width="150" height="auto">
+            </a>
+            
+            <button class="header__menu-btn" aria-label="Abrir menu" id="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <nav class="header__nav" id="header-nav">
                 <ul class="d-flex align-center gap-md">
                     <li><a href="#home" class="header__link">Início</a></li>
                     <li><a href="#story" class="header__link">Nossa História</a></li>
                     <li><a href="#specials" class="header__link">Cardápio</a></li>
                     <li><a href="#contact" class="header__link">Contato</a></li>
                 </ul>
+                <button class="btn btn--outline header__btn-mobile">Pedir Agora <i data-lucide="arrow-right"></i></button>
             </nav>
             <button class="btn btn--outline header__btn">Pedir Agora <i data-lucide="arrow-right"></i></button>
         </div>
@@ -74,7 +82,6 @@
                     <div class="specials__title-wrapper">
                         <span class="section-tag">Nossas Especialidades</span>
                         <h2 class="specials__title">Goles que Valem a Pena Saborear</h2>
-                        <div class="specials__divider"></div>
                     </div>
                     <a href="#" class="btn btn--primary">Ver Cardápio Completo <i data-lucide="arrow-right"></i></a>
                 </div>
@@ -88,7 +95,10 @@
                         <div class="product-card__content">
                             <h3 class="product-card__title">Cappuccino</h3>
                             <p class="product-card__desc">Suave, rico e perfeitamente equilibrado</p>
-                            <span class="product-card__price">R$ 14,50</span>
+                            <div class="product-card__footer">
+                                <span class="product-card__price">R$ 14,50</span>
+                                <span class="product-card__action">Pedir <i data-lucide="arrow-right"></i></span>
+                            </div>
                         </div>
                     </div>
                     <!-- Product 2 -->
@@ -99,7 +109,10 @@
                         <div class="product-card__content">
                             <h3 class="product-card__title">Caramel Latte</h3>
                             <p class="product-card__desc">Doce, cremoso e irresistível</p>
-                            <span class="product-card__price">R$ 18,20</span>
+                            <div class="product-card__footer">
+                                <span class="product-card__price">R$ 18,20</span>
+                                <span class="product-card__action">Pedir <i data-lucide="arrow-right"></i></span>
+                            </div>
                         </div>
                     </div>
                     <!-- Product 3 -->
@@ -110,7 +123,10 @@
                         <div class="product-card__content">
                             <h3 class="product-card__title">Iced Americano</h3>
                             <p class="product-card__desc">Intenso, refrescante e sempre um clássico</p>
-                            <span class="product-card__price">R$ 12,00</span>
+                            <div class="product-card__footer">
+                                <span class="product-card__price">R$ 12,00</span>
+                                <span class="product-card__action">Pedir <i data-lucide="arrow-right"></i></span>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -161,12 +177,20 @@
     <!-- Footer -->
     <footer class="footer section" id="contact">
         <div class="container text-center">
-            <h2 class="footer__logo">BrewCraft</h2>
+            <h2 class="footer__logo">
+                <img src="./assets/img/Logo-brewCraft.png" alt="BrewCraft Logo" class="footer__logo-img" width="180" height="auto">
+            </h2>
             <p class="footer__text">Feito com paixão, preparado para você.</p>
             <div class="footer__social d-flex justify-center gap-sm">
-                <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
-                <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
-                <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                <a href="#" aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                </a>
+                <a href="#" aria-label="Facebook">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-facebook"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                </a>
+                <a href="#" aria-label="Twitter">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-twitter"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+                </a>
             </div>
             <p class="footer__copyright">&copy; 2026 BrewCraft. Todos os direitos reservados.</p>
         </div>

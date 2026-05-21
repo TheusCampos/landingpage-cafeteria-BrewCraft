@@ -9,7 +9,7 @@
 }
 
 .specials__title-wrapper {
-  max-width: 400px;
+  max-width: 700px;
 }
 
 .specials__divider {
@@ -22,57 +22,99 @@
 
 .specials__grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: var(--spacing-lg);
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--spacing-xl);
 }
 
 .product-card {
-  background-color: var(--color-surface);
-  border-radius: var(--radius-md);
+  background-color: transparent;
+  border-radius: 0;
   overflow: hidden;
-  transition: var(--transition-fast);
+  transition: all var(--transition-slow);
+  display: flex;
+  flex-direction: column;
 }
 
 .product-card:hover {
-  transform: translateY(-10px);
-  background-color: var(--color-surface-hover);
+  transform: translateY(-8px);
 }
 
 .product-card__image-wrapper {
-  height: 250px;
+  height: 320px;
+  border-radius: var(--radius-md);
   overflow: hidden;
+  margin-bottom: var(--spacing-md);
+  position: relative;
 }
 
 .product-card__image {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: var(--transition-slow);
+  transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .product-card:hover .product-card__image {
-  transform: scale(1.05);
+  transform: scale(1.08);
 }
 
 .product-card__content {
-  padding: var(--spacing-md);
+  padding: 0 var(--spacing-xs);
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
 }
 
 .product-card__title {
-  font-size: 1.5rem;
+  font-size: 1.25rem;
   margin-bottom: var(--spacing-xs);
+  letter-spacing: 0.02em;
 }
 
 .product-card__desc {
   font-size: 0.875rem;
+  color: var(--color-text-muted);
   margin-bottom: var(--spacing-md);
+  flex-grow: 1;
+}
+
+.product-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding-top: var(--spacing-md);
 }
 
 .product-card__price {
   font-family: var(--font-sans);
-  font-weight: 600;
+  font-weight: 500;
   font-size: 1.125rem;
+  color: var(--color-text);
+}
+
+.product-card__action {
   color: var(--color-primary);
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  opacity: 0;
+  transform: translateX(-10px);
+  transition: all var(--transition-fast);
+}
+
+.product-card:hover .product-card__action {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.product-card__action i,
+.product-card__action svg {
+  width: 16px;
+  height: 16px;
 }
 
 @media (max-width: 768px) {

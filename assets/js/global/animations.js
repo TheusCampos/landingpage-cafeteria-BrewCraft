@@ -17,6 +17,11 @@ export function initAnimations() {
     { y: 20, opacity: 0 }, 
     { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 
     "-=0.6"
+  )
+  .fromTo(".hero__scroll",
+    { opacity: 0 },
+    { opacity: 0.7, duration: 1, ease: "power2.out" },
+    "-=0.4"
   );
 
   // Hero Parallax
@@ -47,7 +52,8 @@ export function initAnimations() {
     }
   );
 
-  // Subtle Parallax for the Background Leaf
+  // Removed parallax for .story__bg-image as requested
+  /*
   gsap.to(".story__bg-image", {
     yPercent: 20,
     ease: "none",
@@ -58,6 +64,7 @@ export function initAnimations() {
       scrub: 1
     }
   });
+  */
 
   gsap.fromTo(".story__image", 
     { scale: 0.85, opacity: 0, rotation: -2 },

@@ -1,18 +1,28 @@
 /* assets/css/pages/index/header.css */
 .header {
-  position: absolute;
+  position: fixed;
   top: 0;
   left: 0;
   width: 100%;
-  padding: var(--spacing-md) 0;
+  padding: 1.5rem 0;
   z-index: 100;
+  transition: all var(--transition-fast);
 }
 
 .header__logo {
-  font-size: 1.5rem;
-  font-weight: 700;
-  color: var(--color-text);
-  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+}
+
+.header__logo-img {
+  height: 80px;
+  width: auto;
+  object-fit: contain;
+  transition: transform var(--transition-fast);
+}
+
+.header__logo-img:hover {
+  transform: scale(1.05);
 }
 
 .header__link {
@@ -22,14 +32,72 @@
   letter-spacing: 0.1em;
   color: var(--color-text);
   transition: var(--transition-fast);
+  display: inline-block;
+  padding: 0.5rem 0;
 }
 
 .header__link:hover {
   color: var(--color-primary);
 }
 
+.header__menu-btn {
+  display: none;
+  background: transparent;
+  border: none;
+  color: var(--color-text);
+  cursor: pointer;
+  padding: 0.5rem;
+  z-index: 101;
+  position: relative;
+  min-width: 48px;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+}
+
+.header__btn-mobile {
+  display: none;
+}
+
 @media (max-width: 768px) {
-  .header__nav {
+  .header__menu-btn {
+    display: flex;
+  }
+  
+  .header__btn {
     display: none;
+  }
+  
+  .header__nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 100%;
+    max-width: 320px;
+    height: 100vh;
+    background-color: var(--color-background);
+    display: flex;
+    flex-direction: column;
+    padding: 100px var(--spacing-md) var(--spacing-md);
+    transition: var(--transition-slow);
+    box-shadow: -5px 0 20px rgba(0,0,0,0.5);
+    z-index: 100;
+  }
+  
+  .header__nav.active {
+    right: 0;
+  }
+  
+  .header__nav ul {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    gap: var(--spacing-md);
+  }
+  
+  .header__btn-mobile {
+    display: flex;
+    margin-top: var(--spacing-lg);
+    width: 100%;
   }
 }

@@ -7,11 +7,22 @@
   background-attachment: fixed;
 }
 
-.promo__content {
-  flex: 1;
-  max-width: 500px;
+.promo::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: rgba(8, 10, 8, 0.7); /* Subtle dark overlay */
+  z-index: 1;
+}
+
+.promo__container {
   position: relative;
   z-index: 2;
+}
+
+.promo__content {
+  flex: 1;
+  max-width: 700px;
 }
 
 .promo__title {
@@ -38,6 +49,9 @@
 }
 
 @media (max-width: 992px) {
+  .promo {
+    background-attachment: scroll;
+  }
   .promo__container {
     flex-direction: column;
     text-align: center;

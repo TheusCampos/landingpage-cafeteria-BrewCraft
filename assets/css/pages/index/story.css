@@ -40,7 +40,7 @@
   max-width: 750px;
   height: auto;
   z-index: 0;
-  opacity: 0.15; /* Keeps it subtle in the background */
+  opacity: 0.25; /* Keeps it subtle in the background */
 }
 
 .story__image {
